@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+i tend to write code
 <!--
 **danzzzg1432/danzzzg1432** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
